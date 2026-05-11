@@ -1,0 +1,19 @@
+# Carbón activado
+
+![Carbón activado](../../jpg/07-remedios-caseros/431-Carbon_activado.jpg)
+
+El carbón activado es muy fino y poroso. Resulta una forma eficaz de eliminar toxinas y venenos del organismo. Reduce la hinchazón, atrapa toxinas y gases para que el organismo no los absorba y actúa como antídoto contra algunos venenos.
+
+**Uso medicinal. Desintoxicar el cuerpo:** El carbón activado tiene poros diminutos que atraen y atrapan las toxinas del cuerpo. Las toxinas se unen al carbón activado y pasan por el organismo. Para utilizar el carbón activado con este fin, toma 10 gramos de carbón activado aproximadamente de 1 a 2 horas antes de cada comida. Haz esto durante dos o tres días. Bebe de 12 a 15 vasos de agua al día durante el proceso de limpieza. Si sufres estreñimiento, bebe un vaso de agua tibia con limón y miel cruda cada media hora hasta que desaparezca.
+
+**Envenenamiento:** El carbón activado es útil para eliminar los venenos químicos que se han ingerido. Los venenos orgánicos como los pesticidas, los fertilizantes, la lejía y el mercurio se adhieren a la superficie del carbón vegetal, impidiendo su absorción en el organismo. También se utiliza para evitar que se absorban los compuestos de una sobredosis accidental o intencionada de fármacos. Es eficaz contra la sobredosis de aspirina, paracetamol, opio, cocaína y morfina. El carbón debe administrarse rápidamente, en la hora siguiente a la ingestión, y en gran cantidad. Cuanto antes mejor. Busca ayuda médica inmediatamente. Para los adultos, se requiere una dosis grande, de 50 a 100 gramos, y de 10 a 25 gramos para los niños. El carbón debe tomarse con una gran cantidad de agua.
+
+**Intoxicación alimentaria:** Muchas personas no saben que el carbón activado es útil para el tratamiento de las náuseas y la diarrea en casos de intoxicación alimentaria. Los adultos toman 25 gramos de carbón activado y los niños necesitan 10 gramos. Se debe tomar el carbón con grandes cantidades de agua inmediatamente ante la sospecha de intoxicación alimentaria. Pueden ser necesarias dosis mayores.
+
+**Mordeduras de serpiente, arañas venenosas y picaduras de insectos:** Para las mordeduras de serpientes y arañas venenosas, incluidas las de la araña viuda negra y la reclusa parda, utiliza una mezcla de carbón activado y aceite de coco a partes iguales. Mézclalos y cubre el mordisco y una amplia zona alrededor. Cubre con una venda para evitar manchar la ropa. El veneno de las picaduras se traslada al tejido que las rodea, por eso es necesario cubrir una amplia zona alrededor de la picadura con el carbón activado. Transcurridas dos o tres horas, aclarar bien la zona y aplicar de nuevo. Repite la aplicación hasta que desaparezca la inflamación y la herida esté cicatrizando. Para las picaduras de insectos, aplica una pequeña cantidad de la mezcla, repitiendo cada hora hasta que desaparezca la picadura. Si se trata de una mordedura venenosa grave, busca atención médica.
+
+**Acné:** Trata el acné con carbón activado mezclado con gel de aloe vera. Extender la mezcla sobre las zonas afectadas y dejar secar. A continuación, aclarar completamente. Yo prefiero tratar toda la zona. El carbón activado también puede mezclarse con jabón y limpiadores corporales para utilizarlo en las zonas afectadas.
+
+**Evitar el carbón activado:** No utilices carbón activado en casos de intoxicación por petróleo, alcohol, lejía, ácidos y otros productos químicos corrosivos. No tomes carbón activado si tomas medicamentos con receta. Puede interferir con algunos medicamentos. Consulta a tu médico para obtener más información sobre tu medicación.
+
+**Precauciones:** El carbón activado no es lo mismo que el carbón que se utiliza en una barbacoa. El carbón de barbacoa no debe consumirse nunca. Bebe de 12 a 15 vasos de agua al día cuando tomes carbón activado. El agua evita la deshidratación y el estreñimiento que causa el carbón activado.

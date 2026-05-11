@@ -1,0 +1,35 @@
+# Cedro rojo occidental, Thuja plicata
+
+![Cedro rojo occidental](../../jpg/04-arboles-y-arbustos/337-Cedro_rojo_occidental_Thuja_plicata.jpg)
+
+El cedro rojo occidental es un árbol increíblemente útil y con una rica historia como material de construcción. Era considerado un árbol sagrado. Muchas personas valoran el árbol por su bella y útil madera, y su corteza para cestería, ropa y cuerdas. Con sus 60 m de altura, es un árbol imponente. Siempre me paro para observarlo cuando veo uno. Pertenece a la familia de las cupresáceas. Prefiere suelos húmedos y climas frescos.
+
+**Identificación:** Este árbol destaca por sus 60 m de altura y 6 m de diámetro. No pasan desapercibidos. Es un árbol de hoja perenne con una base ancha, tronco estriado y corteza de color gris a rojo canela. Las hojas son de color amarillo verdoso con escamas planas y opuestas. Las ramas suelen tener forma de J y se curvan hacia el cielo. A finales de otoño, el árbol se llena de flores redondas que le dan un aspecto dorado, sobre todo cuando el polen se libera en una espesa nube amarilla. Las flores se convierten en pequeños conos de semillas con 8 o hasta 12 escamas. Cada cono mide aproximadamente 3,75 cm de largo.
+
+**Uso medicinal:** El cedro rojo occidental es antifúngico, antivírico, antibacteriano y antioxidante. Los nativos americanos lo han utilizado durante siglos y se sigue utilizando hoy en día.
+
+**Tratamiento de problemas cutáneos:** La corteza de cedro rojo es útil para tratar forúnculos, tiña, infecciones de la piel, llagas e hinchazones. Hacer una pasta con la corteza pulverizada para aplicarla directamente sobre la infección. También se puede utilizar polvo de corteza seca para cauterizar llagas y detener hemorragias. Una infusión de la corteza interior funciona como limpiador para calmar la piel irritada. Una cataplasma de corteza interna molida es útil para carbuncos y forúnculos.
+
+**Tónico saludable:** La infusión de cedro rojo es una buena medicina para favorecer la salud del corazón y de todo el cuerpo. Preparo una infusión con la corteza y las ramitas para un buen tónico corporal. No lo uses si tienes los riñones débiles y si te produce malestar estomacal, prueba mejor con una tintura.
+
+**Reduce la inflamación, el dolor y la hinchazón:** Una decocción fuerte de hojas de cedro rojo aplicada directamente sobre la piel ayuda a aliviar los dolores musculares y articulares. Para la artritis, se prescribe una infusión suave varias veces al día hasta que se alivie el dolor articular.
+
+**Para la caspa:** Para aliviar la caspa, utiliza una decocción de las ramitas y las hojas. Mejora la salud del cuero cabelludo y detiene el picor y la descamación de la caspa.
+
+**Verrugas, infecciones por hongos y levaduras e infecciones víricas de la piel:** El cedro rojo tiene fuertes propiedades antivirales que matan el virus que causa las verrugas. Aplica una tintura de hojas o una infusión de aceite 3 veces al día hasta que la verruga se caiga. También trata las infecciones fúngicas de la piel y las uñas y otras infecciones víricas cutáneas. Aplica aceite de cedro rojo occidental directamente sobre la zona afectada varias veces al día y continúa aplicándolo durante al menos una semana después de que hayan desaparecido todos los síntomas. Combínalo con un uso interno como tintura. También se puede utilizar una infusión de las hojas como ducha para las infecciones vaginales.
+
+**Hongos de los pies:** Para los hongos de los pies, utiliza una pomada o remoja los pies en una infusión de cedro. Prepara tu agua limpiadora con una taza de hojas de cedro rojo en 10 tazas de agua hirviendo. Deja enfriar la infusión hasta que esté a la temperatura adecuada para un remojo caliente. Colócalo en una palangana y deja en remojo los pies durante 10 o 15 minutos.
+
+**Estimula el sistema inmunitario:** El cedro rojo mejora la función inmunitaria estimulando los glóbulos blancos para que combatan las infecciones, limpien de toxinas el organismo y ataquen las células cancerosas.
+
+**Infecciones respiratorias:** Las infecciones respiratorias responden fácilmente al vapor infundido con corteza o aceite de cedro rojo. El cedro favorece el flujo sanguíneo a los pulmones y permite que el cuerpo absorba más oxígeno. Coloca la hoja de cedro picada en un vaporizador y respira el vapor profundamente durante al menos 5 minutos por sesión. Utiliza el vapor hasta 5 veces al día para despejar las vías respiratorias. Para la congestión de los senos nasales o la tos crónica, puede que necesites llevarlo a cabo más a menudo.
+
+**Recolección:** Todas las partes del árbol son útiles, incluida la madera, la corteza, las raíces y las hojas. Las partes más fáciles de utilizar con fines medicinales son las hojas y la corteza, así que me centro sobre todo en ellas. Recoge las hojas a finales de verano o principios de otoño, cuando el contenido de aceite es más alto, o cuando lo necesites a lo largo del año. Poda las ramas pequeñas hasta que tengas la cantidad deseada. Utilízalas frescas o sécalas para poder utilizarlas en el futuro. Triturar justo antes de usar para que se liberen los aceites.
+
+**Precauciones:** El cedro rojo es una medicina fuerte y debe utilizarse con moderación y cuidado. No utilices cedro rojo en ninguna de sus formas si puedes estar embarazada. Estimula las contracciones uterinas y podría provocar un aborto. Algunas personas son alérgicas al cedro rojo. Las irritaciones cutáneas pueden ser graves. Prueba el aceite en una zona muy pequeña de la piel y durante unos días antes de utilizarlo en una zona más amplia. Utiliza el cedro rojo en dosis bajas y durante periodos cortos. No utilices cedro rojo si tienes los riñones débiles.
+
+**Recetas.** 
+
+**Aceite de cedro rojo occidental:** Ingredientes: hojas frescas de cedro, finamente picadas, un aceite portador como el aceite de oliva ecológico o aceite de coco. Pica finamente las hojas de cedro frescas y colócalas en la parte superior de un hervidor doble o baño María. Llena de agua la olla inferior de modo que el agua no toque el fondo de la olla superior. Cubre las hojas con aceite de oliva u otro aceite portador. Calienta suavemente el aceite sin que llegue a hervir. Enciende y apaga la olla a lo largo del día para mantener el aceite caliente sin que exista un exceso de calor. Comprueba y rellena el nivel de agua del recipiente inferior a lo largo del día. Calienta el aceite suavemente, encendiéndolo y apagándolo durante una semana o hasta que el aceite tenga un color verde oscuro y un fuerte olor a cedro. Cuela el aceite de cedro a través de una gasa y aprieta el paño para obtener todo el aceite posible. Etiqueta y fecha el aceite y guárdalo en un lugar fresco y oscuro.
+
+**Infusión de cedro rojo occidental:** Ingredientes: 1 cucharada (15 g) de hojas de té de cedro frescas o secas, picadas, 1 taza (250 ml) de agua fría. Introduce las hojas de cedro picadas en el agua fría y tápalo. Deja reposar varias horas o toda la noche. Bebe de ¼ a ½ taza (de 60 ml a 120 ml), dos veces al día. Guarda la infusión restante en el frigorífico.

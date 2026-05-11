@@ -1,0 +1,14 @@
+# Tinturas y extractos
+
+Las tinturas son extractos medicinales de cualquier hierba o brebaje con una base de alcohol, vinagre o glicerina. Dado que el alcohol es un disolvente universal, suele extraer los aceites esenciales de las hierbas sin problemas, así como la mayoría de los demás compuestos químicos que el agua puede extraer (ten en cuenta que algunas hierbas necesitan una doble extracción en agua y alcohol para acceder a todos los compuestos medicinales).
+
+Pero las tinturas alcohólicas tienen otra característica mucho más importante. El organismo las absorbe más rápidamente que cualquier otro medio de administración de medicamentos a base de plantas. Esto se debe a la base de alcohol, que comienza a absorberse a través de la pared del estómago e incluso en la boca al tomar la tintura. En lugar de ser digeridas, como la comida o la bebida, las hierbas pasan directamente al torrente sanguíneo.
+
+Otra ventaja de las tinturas es que no caducan, siempre que se guarden en un recipiente bien cerrado. El alcohol es uniformemente mortal para cualquier microorganismo que pueda entrar en contacto con él, por lo que no es posible que la tintura se descomponga. El mayor riesgo es la evaporación.
+
+Para hacer una tintura necesitarás algún tipo de alcohol consumible que tenga al menos 80 grados (40% de alcohol). El vodka es el alcohol de elección, porque no tiene sabor. Pero el ron, la ginebra, el brandy y el güisqui también son válidos. También puedes utilizar vinagre de sidra de manzana o glicerina vegetal de calidad alimentaria, aunque no suelen funcionar tan bien con muchas hierbas y no tendrán tanta duración.
+
+1. Llena un tarro de cristal de 1/3 a 1/2 de su capacidad con las hierbas secas que vayas a utilizar para la tintura, pero sin apelmazarlo (la cantidad de hierba utilizada depende de la superficie y la capacidad de extracción de la hierba). También puedes utilizar hierbas frescas: utilizar en este caso 2 veces la cantidad de hierbas secas.
+2. Llena el tarro con el alcohol, dejando 1,25 cm de espacio libre. Remueve bien.
+3. Cierra la tapa del tarro, etiquétalo con la fecha, y consérvalo en un lugar fresco y seco. Las tinturas pueden tardar entre 4 semanas y 6 meses en extraerse completamente, dependiendo de las hierbas que se utilicen. La mayoría de las hierbas estarán en 2 meses. Si es posible, agita el tarro una vez al día.
+4. Una vez que la tintura esté terminada, normalmente unas 8 semanas, cuela las hierbas y vuelve a embotellar el producto final. El alcohol hace que sea muy estable y las tinturas pueden durar hasta 7 años. Mucha gente pone las tinturas en frascos cuentagotas para facilitar su uso, pero cualquier frasco pequeño de cristal sirve. De ½ a 1 cucharadita (2,5 ml - 5 ml) es una dosis normal para adultos. Para los niños, la dosis será entre 1/4 a 1/3 de la dosis para los adultos, dependiendo del peso.

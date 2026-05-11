@@ -1,0 +1,11 @@
+# Dra Nicole Apelian
+
+![Dra Nicole Apelian](../jpg/002-Dra_Nicole_Apelian.jpg)
+
+La Dra. Nicole Apelian es herbolaria, madre, instructora de técnicas de supervivencia, antropóloga y bióloga. Se licenció en Biología por la Universidad McGill de Canadá y posee un máster en Ecología por la Universidad de Oregón. Se doctoró en el Prescott College mientras trabajaba como antropóloga y etnobotánica en Botsuana. También es autora del libro: Guía de referencia para sobrevivir en la naturaleza: Preparación y remedios al aire libre.
+Ha vivido durante años en la naturaleza con los bosquimanos del desierto del Kalahari, uno de los pueblos indígenas que aún viven como cazadores-recolectores. Gracias a las sólidas relaciones que se crean dentro de la tribu, Nicole aprendió muchos de los remedios y habilidades que practica y enseña en la actualidad.
+En el año 2000, Nicole fue diagnosticada con esclerosis múltiple, lo que la llevó a aplicar sus conocimientos de investigación a su propio bienestar personal. Se centró en una estrategia de vida sana, basada en una profunda conexión con la naturaleza y prácticas de gratitud. A través de efectuar cambios en su estilo de vida, reconociendo los profundos vínculos entre la mente y el cuerpo, y elaborando y utilizando sus propios remedios, Nicole pasó de estar postrada en una cama a tener una vida plena. De simplemente sobrevivir, a prosperar.
+Cree firmemente que hay muchas personas sufriendo que necesitan encontrar su propio remedio. Esto se convirtió en una misión para ella y es la razón principal que la llevó a escribir este libro. Aquí se reflejan más de 28 años de conocimientos sobre plantas y sus experiencias personales en la elaboración de cataplasmas, tinturas, decocciones, pomadas, aceites infusionados y otros remedios herbales.
+Ha ayudado a miles de personas a tratarse de manera natural siguiendo sus consejos de bienestar holístico y utilizando remedios a base de hierbas.
+En el año 2015 fue una de las primeras mujeres seleccionadas para el exitoso programa de televisión Alone, de History Channel. A pesar de tener esclerosis múltiple, sobrevivió en solitario durante 57 días seguidos en una zona remota de la isla de Vancouver con poco más que su cuchillo de caza y los alimentos y medicinas silvestres que encontró en la zona.
+Para más información sobre Nicole, visita: www.nicoleapelian.com

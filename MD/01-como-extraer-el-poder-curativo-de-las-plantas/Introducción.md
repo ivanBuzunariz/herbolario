@@ -1,0 +1,13 @@
+# Introducción
+
+Si se compara con la historia de la humanidad, la medicina moderna no lleva tanto tiempo entre nosotros. La medicina tiene una historia mucho más antigua que la industria farmacéutica moderna. El ser humano ha utilizado medicamentos desde hace miles de años. Pero las medicinas que se utilizaban antes de los conocimientos científicos actuales eran de origen natural, aprovechaban las cualidades medicinales de lo que la naturaleza nos proporciona.
+
+Las hierbas medicinales que han existido desde siempre siguen funcionando hoy en día, igual que lo han hecho a lo largo de la historia. Lo que antes era nuestra única medicina sigue existiendo, aunque cada vez son menos las personas que lo conocen. Esperamos que este libro te ayude a redescubrir y transmitir estos conocimientos olvidados.
+
+La industria farmacéutica se burla a menudo de la herbología y, sin embargo, es la predecesora de gran parte de ella. Muchos de los productos farmacéuticos actuales intentan replicar lo que la naturaleza proporciona. La mayoría de lo que llamamos medicamentos son creaciones artificiales ligeramente alteradas químicamente con respecto a la naturaleza. Y esto se lleva a cabo porque la legislación sobre patentes no permite registrar algo que existe de forma natural. 
+
+Así, los grandes laboratorios farmacéuticos tienen que ofrecer una alternativa adecuada, pero muchas de las medicinas comerciales tienen graves efectos secundarios. Esto no quiere decir que la medicina moderna y la herbología no puedan coexistir. Sí es posible. Pero muchos medicamentos nuevos pueden sustituirse fácilmente por hierbas que suponen un coste y un riesgo inferiores, tanto para nuestro bolsillo como para nuestro organismo.
+
+En un mundo postapocalíptico, estas hierbas medicinales pueden ser lo único que tengamos a nuestro alcance. En el caso de que los métodos modernos de fabricación y distribución dejasen de estar disponibles, tendríamos que depender de lo que se pueda cultivar. Muchos de los que tienen conocimientos de medicina botánica ya cultivan y cuidan las plantas necesarias y han aprendido a aprender a elaborar medicinas a partir de ellas.
+
+Una de las ventajas de cultivar y utilizar tus propias hierbas, en lugar de comprar suplementos en el herbolario local, es que puedes tener certeza sobre su frescura y forma de cultivo. Cuanto antes puedas preparar y almacenar las hierbas para su posterior utilización, más potentes serán. Al mismo tiempo, sabrás exactamente lo que hay en cualquier mezcla de hierbas que elabores, teniendo la tranquilidad de que no hay aditivos ni añadidos innecesarios. Solo las hierbas que quieres y necesitas.

@@ -1,0 +1,24 @@
+# Eupatoria, Eupatorium perfoliatum
+
+![Eupatoria](../../jpg/02-plantas-de-cultivo-propio/086-Eupatoria_Eupatorium_perfoliatum.jpg)
+![Eupatoria 2](../../jpg/02-plantas-de-cultivo-propio/087-Eupatoria_Eupatorium_perfoliatum.jpg)
+
+Esta hierba recibió supuestamente el nombre en inglés de boneset (algo así como colocahuesos) por su éxito en el tratamiento del dengue, o fiebre de los huesos rotos. Es excelente para tratar la fiebre y muy popular para los resfriados de pecho y la gripe. Esta hierba es perenne y pertenece a la familia de las asteráceas y los girasoles. Es una reconocida febrífuga.
+
+**Identificación:** La eupatoria tiene tallos erectos y peludos que crecen de 0,6 a 1,2 m de altura y se ramifican en la parte superior. Las hojas son grandes, opuestas y se unen en la base. Tienen forma lanceolada, dientes finos y venas prominentes. Las hojas miden de 10 a 20 cm de largo, siendo las inferiores más grandes que las superiores. Las hojas son rugosas en la parte haz y vellosas, resinosas y punteadas en envés. Las hojas de la eupatoria se distinguen fácilmente. Están perforadas por el tallo o connadas. Las numerosas y grandes inflorescencias de la eupatoria son terminales y ligeramente convexas, con 10 a 20 flósculos blancos, y tienen pelos erizados dispuestos en una sola fila. La fragancia es ligeramente aromática, mientras que el sabor es astringente y marcadamente amargo. Florece de julio a septiembre y puede variar mucho en tamaño, vellosidad y otros aspectos.
+
+**Uso medicinal:** Se utilizan las flores y las hojas. Es mejor dejarla secar que utilizarla fresca debido a cierto grado de toxicidad. Las principales propiedades medicinales de la eupatoria incluyen su uso como antiespasmódico, sudorífico, productor de bilis, emético, reductor de la fiebre, laxante, purgante, estimulante y vasodilatador.
+
+**Resfriados, gripe, bronquitis, congestión y exceso de mucosidad:** La eupatoria se ha demostrado una excelente elección para el tratamiento del resfriado común, la gripe y las infecciones respiratorias. Retiene la producción de mucosidad, aumenta la fluidez de las flemas y ayuda a eliminarlas del organismo, combate las infecciones víricas y bacterianas y favorece la sudoración, lo que ayuda a reducir la fiebre asociada. Las personas tratadas con eupatoria en una fase temprana de la enfermedad presentan síntomas más leves y se recuperan más rápido. La tintura es la forma más fácil de utilizar.
+
+**Fiebre del dengue, también conocida como fiebre quebrantahuesos:** El dengue tiene lugar en ambientes tropicales y, aunque todavía no es un problema en países como Estados Unidos, probablemente solo sea cuestión de tiempo que se den casos. La eupatoria es la hierba de elección para combatir el dengue, una dolorosa enfermedad transmitida por un mosquito que provoca fiebres altas y terribles dolores musculares y óseos. Reduce las fiebres y combate las causas subyacentes de la enfermedad. También proporciona al paciente cierto alivio del dolor que se describe como si se fueran a romper los huesos.
+
+**Malaria:** Los nativos americanos han utilizado profusamente la eupatoria para tratar la malaria. Favorece la sudoración, y esto ayuda a aliviar la fiebre asociada con la malaria y palia la gravedad de la enfermedad.
+
+**Fiebre amarilla y fiebre tifoidea:** La eupatoria es de utilidad en el tratamiento de la fiebre amarilla y la fiebre tifoidea, pero no es tan eficaz como para tratar el dengue y la malaria. En este caso, su principal uso es su capacidad para reducir las fiebres que la acompañan.
+
+**Recolección:** Cosecha las hojas y los tallos floridos de la eupatoria durante el verano, justo antes de que se abran las yemas. Sécalas para utilizarlas más adelante. Las semillas de la eupatoria maduran aproximadamente un mes después de la floración y se recogen cuando las cabezas están secas, partidas y la semilla algodonada empieza a surgir. Si las semillas se recogen antes, seca las simientes durante 1 o 2 semanas en unas bolsas de papel abiertas.
+
+**Precauciones:** No utilizar la eupatoria en mujeres embarazadas, mujeres en período de lactancia ni en niños pequeños. No es apta para el uso prolongado.
+
+**Recetas. Infusión de eupatoria:** Es bueno tomar una infusión caliente de eupatoria para aliviar la fiebre y tratar resfriados, gripe y otras enfermedades afines. Utilízalo frío como tónico o tintura. Ingredientes: 28 g de hoja seca de eupatoria, 1 litro de agua hirviendo y un tarro de 1 con tapa hermética. Instrucciones: Pon las hojas secas de eupatoria en el tarro y vierte el agua hirviendo hasta llenarlo. Tápalo bien y agítalo suavemente para distribuir la hierba. Dejar reposar la infusión durante 4 horas. Pásalo por un filtro de café o un colador fino. Caliéntalo antes de beberlo. Es muy amargo, pero calentarlo ayuda con el sabor.

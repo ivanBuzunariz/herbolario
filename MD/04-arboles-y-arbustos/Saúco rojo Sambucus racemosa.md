@@ -1,0 +1,15 @@
+# Saúco rojo, Sambucus racemosa
+
+![Saúco rojo](../../jpg/04-arboles-y-arbustos/395-Sauco_rojo_Sambucus_racemosa.jpg)
+
+El saúco rojo también se conoce como saúco escarlata o sauquero rojo. Pertenece a la familia de las Adoxaceae y es de crecimiento rápido.
+
+**Identificación:** El saúco rojo es un arbusto caducifolio que crece en climas más templados a lo largo de los ríos y en los bosques. En la madurez parece un árbol y alcanza casi 6 m de altura. Las ramas del saúco rojo suelen ser anchas y tienden a arquearse hacia fuera desde el centro de la planta. Las ramas son blandas al tacto y flexibles, con un centro puntiagudo y una superficie articulada irregular. Las hojas verdes compuestas de forma ovalada se agrupan a lo largo de las ramas, creciendo desde la base en grupos de 3 a 7 foliolos por grupo. Los foliolos son dentados y lanceolados. La temporada de crecimiento del saúco rojo comienza en los primeros meses de primavera y, una vez que florece, genera numerosas flores diminutas de color blanquecino en racimos piramidales durante los meses de primavera y verano. Durante estos meses, los racimos de frutos carnosos en forma de drupa adquieren un color rojo brillante, a veces morado. El follaje desprende un potente olor, que es el origen de uno de los apodos del saúco rojo: el saúco maloliente.
+
+**Como alimento y otros usos:** Las bayas son comestibles cocidas y se utilizan en jaleas, jarabes y tartas. Por seguridad, es mejor escupir las semillas. Las bayas de saúco rojo cocidas tienen un sabor amargo y un olor acre, por lo que es mejor mezclarlas con otras frutas o endulzarlas con miel mientras se cocinan. Las flores se secan y se utilizan para hacer vino y se pueden cocinar y comer con moderación. Las flores se secan antes de cocinarlas. No consumas ninguna otra parte de esta planta, ya que contiene toxinas productoras de cianuro. Yo utilizo los tallos para hacer avivadores de fuego, ya que es fácil limpiar su centro puntiagudo. También se utilizan para fabricar instrumentos, como flautas.
+
+**Uso medicinal. Reductor de la fiebre, remedio para el resfriado y laxante:** La tisana o el jarabe elaborado hirviendo bayas de saúco rojo y consumiendo el líquido funciona como tónico para resfriados, fiebres y también como laxante. Cuela las semillas y bebe el líquido después de la cocción. La infusión hace que el cuerpo sude, lo que refresca el organismo. Los compuestos curativos de las bayas alivian los síntomas y ayudan al organismo a curarse más rápidamente.
+
+**Forúnculos, abscesos e infecciones cutáneas:** Las hojas del saúco rojo extraen el líquido y el pus de forúnculos y abscesos, ayudando a reducir la inflamación y aliviando el dolor al tiempo que favorecen la cicatrización. Aplica hojas frescas magulladas como cataplasma. Solo para uso externo.
+
+**Precauciones:** Las bayas del saúco rojo son tóxicas crudas y pueden causar molestias estomacales e indigestión. Sin embargo, son seguras y comestibles cocidas y sin semillas. Las hojas, los brotes y las raíces se consideran tóxicos y no deben comerse, ni siquiera después de cocerlos.
